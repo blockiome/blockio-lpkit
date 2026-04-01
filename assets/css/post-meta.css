@@ -1,0 +1,80 @@
+.blockio-lpkit-meta-box {
+    padding: 10px 0;
+}
+
+.blockio-lpkit-meta-box .description {
+    margin-bottom: 20px;
+    font-style: italic;
+    color: #666;
+}
+
+.blockio-product-item {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr 1fr;
+    gap: 15px;
+    align-items: start;
+}
+
+.blockio-product-color {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.blockio-color-input {
+    flex: 1;
+}
+
+.blockio-color-picker {
+    width: 50px;
+    height: 38px;
+    padding: 2px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.blockio-product-select-wrapper {
+    min-width: 0;
+}
+
+.blockio-product-attribute-value input {
+    width: 100%;
+}
+
+.blockio-product-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.blockio-product-actions .button {
+    width: 100%;
+    text-align: center;
+}
+
+.blockio-set-primary.is-primary {
+    background: #692234;
+    color: #fff;
+    border-color: #692234;
+}
+
+.blockio-set-primary.is-primary:hover {
+    background: #5a1d2a;
+    border-color: #5a1d2a;
+}
+
+#blockio-add-product {
+    margin-top: 10px;
+}
+
+@media (max-width: 782px) {
+    .blockio-product-item {
+        grid-template-columns: 1fr;
+    }
+}
